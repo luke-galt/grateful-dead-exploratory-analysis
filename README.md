@@ -2,7 +2,7 @@
 
 The Grateful Dead are well known for having long live setlists with a huge array of songs to choose from. Throughout my long standing obsession with the band, I've always wondered how they decided setlists and whether there was any pattern to them at all. To study this mathematically, I created this project to explore their setlist trends over the years, as well as fitting a Markov Chain to see if there is any meaningful way to predict what comes next in a set, and whether there is indeed any method behind the madness of the Grateful Dead.
 
-The analysis arrived at a 49.2% chance that the next song in a setlist that the model had never seen would be in the models top 5 predictions. This is compared to a baseline hit rate of 14.6% when always guessing from the top 5 most popular songs. This shows the model has some real predictive power considering the model has over 400 songs that could come next. 
+The analysis arrived at a 49.3% chance that the next song in a setlist that the model had never seen would be in the models top 5 predictions. This is compared to a baseline hit rate of 15.2% when always guessing from the top 5 most popular songs. This shows the model has some real predictive power considering the model has over 400 songs that could come next. 
 
 ![alt text](https://github.com/luke-galt/grateful-dead-exploratory-analysis/blob/245b662d094b9b41c2918e5fdc4d2166f77e5700/images/RelativeHeatmap.png?raw=true)
 
